@@ -27,8 +27,7 @@
   &nbsp;&nbsp;&nbsp;
   <img src="http://smkislamkrembung.sch.id/logo.webp" height="55" alt="SMK Islam Krembung" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Seal_of_Sidoarjo_Regency.svg/240px-Seal_of_Sidoarjo_Regency.svg.png" height="55" alt="Kabupaten Sidoarjo" />
-</p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Seal_of_Sidoarjo_Regency.svg/200px-Seal_of_Sidoarjo_Regency.svg.png" height="55" alt="Kabupaten Sidoarjo" />
 
 <br/>
 
