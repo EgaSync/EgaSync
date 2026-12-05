@@ -30,6 +30,7 @@
   <img src="https://komarev.com/ghpvc/?username=putraalegra6-collab&style=flat-square&color=ffffff&label=PROFILE+VIEWS" />
   <img src="https://img.shields.io/github/followers/putraalegra6-collab?style=flat-square&color=ffffff&labelColor=161b22&label=FOLLOWERS" />
 </p>
+
 ---
 
 ## 💫 About Me
