@@ -27,7 +27,7 @@
   &nbsp;&nbsp;&nbsp;
   <img src="http://smkislamkrembung.sch.id/logo.webp" height="55" alt="SMK Islam Krembung" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/putraalegra6-collab/putraalegra6-collab/main/1796463609781.png" height="55" alt="Kabupaten Sidoarjo" />
+  <img src="https://raw.githubusercontent.com/putraalegra6-collab/putraalegra6-collab/main/1001135843.png" height="55" alt="Kabupaten Sidoarjo" />
 </p>
 
 <br/>
