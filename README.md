@@ -1,56 +1,138 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=190&section=header&text=Alegra%20Putra%20Anggara&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Developer%20%7C%20Student%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=15" width="100%" alt="Alegra Header"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Web+Developer+in+Progress;Building+Useful+Digital+Projects;Belajar+%E2%80%A2+Mencoba+%E2%80%A2+Berkembang;JavaScript+%7C+Python+%7C+Web+Development" alt="Typing Animation"/></div>✦ About Me
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Alegra%20Putra%20Anggara&fontSize=38&fontColor=ffffff&color=0:0d1117,100:161b22&stroke=ffffff&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=Developer%20%7C%20Student%20%7C%20Tech%20Enthusiast&descSize=14&descAlignY=65&descColor=8b949e" width="100%" />
+</p>
 
-Hi! I'm Alegra Putra Anggara, a developer and student from Sidoarjo, East Java, Indonesia.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Building+Ideas+Into+Reality+%E2%9C%A6;Web+Developer+%26+Programmer;Always+Learning+Something+New;Open+Source+Enthusiast" />
+</p>
 
-I'm currently studying at SMK Islam Krembung. I enjoy exploring technology, developing web applications, building REST APIs, and creating automation tools.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=putraalegra6-collab&style=flat-square&color=ffffff&label=PROFILE+VIEWS" />
+</p>
 
-Saya senang mempelajari teknologi baru, bereksperimen dengan berbagai ide, dan membangun project yang bermanfaat. Bagi saya, setiap project adalah kesempatan untuk belajar dan berkembang.
+---
 
-What I'm Interested In
+## 💫 About Me
 
-- Web Development & Responsive Interfaces
-- REST API & Backend Development
-- JavaScript & Python Programming
-- Automation Tools
-- UI/UX Design
-- Open Source Projects
+Hi! I'm **Alegra Putra Anggara**, a developer and student from **Sidoarjo, East Java, Indonesia**.
 
-🌐 Connect With Me
+I'm currently studying at **SMK Islam Krembung**. I enjoy exploring technology, developing web applications, building REST APIs, and creating automation tools using **JavaScript** and **Python**.
 
-<div align="center"><a href="https://github.com/putraalegra6-collab"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://instagram.com/egaa_166"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F"/></a>
-<a href="https://tiktok.com/@egaa_122"><img src="https://img.shields.io/badge/TikTok-0D1117?style=for-the-badge&logo=tiktok&logoColor=white"/></a>
-<a href="https://wa.me/62881026046579"><img src="https://img.shields.io/badge/WhatsApp-0D1117?style=for-the-badge&logo=whatsapp&logoColor=25D366"/></a>
+Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia programming, dan membangun project yang bermanfaat.
 
-</div>💻 Tech Stack
+---
 
-Languages
+## 🚀 What I'm Interested In
 
-<div align="center"><img src="https://skillicons.dev/icons?i=javascript,typescript,python,html,css&theme=dark"/></div>Frameworks & Libraries
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=800&color=8B949E&center=true&vCenter=true&width=600&lines=Web+Development+%26+Responsive+Interfaces;REST+API+%26+Backend+Development;JavaScript+%26+Python+Programming;Automation+Tools;UI%2FUX+Design;Open+Source+Projects" />
+</p>
 
-<div align="center"><img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,tailwind&theme=dark"/></div>Tools & Platforms
+---
 
-<div align="center"><img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,figma,canva,vscode&theme=dark"/></div>📊 GitHub Analytics
+## 🌐 Connect With Me
 
-<div align="center"><a href="https://github.com/putraalegra6-collab">
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=putraalegra6-collab&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github" alt="GitHub Stats"/>
-</a>
-<a href="https://github.com/putraalegra6-collab">
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=putraalegra6-collab&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages"/>
-</a></div>🔥 Contribution Streak
+<p align="center">
+  <a href="https://instagram.com/egaa_166">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://tiktok.com/@egaa_122">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  </a>
+  <a href="https://wa.me/62881026046579">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="https://github.com/putraalegra6-collab">
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-<div align="center"><img width="80%" src="https://streak-stats.demolab.com?user=putraalegra6-collab&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution Streak"/></div>📈 Contribution Activity
+---
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=putraalegra6-collab&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" width="98%" alt="Contribution Activity Graph"/></div>🏆 GitHub Trophies
+## 💻 Tech Stack
 
-<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=putraalegra6-collab&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4" width="98%" alt="GitHub Trophies"/></div>📌 Explore My Repositories
+**Languages**
 
-<div align="center"><a href="https://github.com/putraalegra6-collab?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
-</a><p>Interested in what I'm building? Explore my projects, experiments, and development journey.</p></div>✦ A Little Reminder
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css" />
+</p>
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Learning.+Building.+Improving.;Terus+belajar%2C+terus+berkarya.;One+project+at+a+time.;The+journey+never+stops." alt="Animated Closing"/><br/><img src="https://komarev.com/ghpvc/?username=putraalegra6-collab&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" alt="Profile Views"/><br/><br/>
+**Frameworks & Libraries**
 
-<sub>Made with dedication by Alegra Putra Anggara</sub>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,tailwind,express,vite" />
+</p>
 
-</div><img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%" alt="Footer"/>
+**Tools & Platforms**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,figma,canva,vscode,linux,bash,postman,docker" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=putraalegra6-collab&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=putraalegra6-collab&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://streak-stats.demolab.com?user=putraalegra6-collab&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=8b949e&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=putraalegra6-collab&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=putraalegra6-collab&theme=github-compact&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=8b949e" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OPEN_SOURCE-ffffff?style=for-the-badge&logo=github&logoColor=0d1117" />
+  <img src="https://img.shields.io/badge/CONTINUOUS_LEARNING-161b22?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/PROJECT_BUILDER-0d1117?style=for-the-badge&logo=codeproject&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DEVELOPER-111827?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/ALWAYS_IMPROVING-161b22?style=flat-square&logo=gitbook&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=putraalegra6-collab&theme=onestar&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+## 📌 Explore My Repositories
+
+<p align="center">
+  <a href="https://github.com/putraalegra6-collab?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-ffffff?style=for-the-badge&logo=github&logoColor=0D1117" />
+  </a>
+</p>
+
+<p align="center">
+  Interested in my projects and experiments? Feel free to explore my repositories.
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:161b22,100:0d1117&section=footer&fontColor=ffffff&fontSize=14&text=Learning.%20Building.%20Improving.&fontAlignY=55&descColor=8b949e&desc=Terus%20belajar%2C%20terus%20berkarya%2C%20dan%20terus%20berkembang.&descSize=11&descAlignY=78" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&pause=2000&color=8B949E&center=true&vCenter=true&width=400&lines=Made+with+dedication+by+Alegra+Putra+Anggara+%E2%9C%A6" />
+</p>
