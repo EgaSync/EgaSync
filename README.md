@@ -53,17 +53,22 @@ Languages
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,figma,canva,vscode" />
 </p>📊 GitHub Analytics
+📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=putraalegra6-collab&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9A6&icon_color=00D9A6&text_color=C9D1D9&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=putraalegra6-collab&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9A6&text_color=C9D1D9" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=putraalegra6-collab&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=putraalegra6-collab&theme=github_dark" />
 </p><p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=putraalegra6-collab&hide_border=true&background=0D1117&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+  <img width="95%" src="https://streak-stats.demolab.com?user=putraalegra6-collab&theme=transparent&hide_border=true&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 </p>📈 Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=putraalegra6-collab&bg_color=0D1117&color=00D9A6&line=00D9A6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=putraalegra6-collab&theme=github_dark" />
 </p>🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=putraalegra6-collab&theme=darkhub&no-frame=true&no-bg=true&column=4" />
+</p>
 
 <p align="center">
   <img width="95%" src="https://github-profile-trophy.vercel.app/?username=putraalegra6-collab&theme=matrix&no-frame=true&no-bg=true&column=4&margin-w=10" />
