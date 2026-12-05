@@ -37,6 +37,7 @@ Saya senang belajar teknologi baru, mencoba berbagai pendekatan dalam programmin
 Saya percaya bahwa konsistensi dan rasa ingin tahu adalah kunci untuk terus maju di dunia teknologi.
 
 
+
 ---
 
 🚀 What I'm Interested In
