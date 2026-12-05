@@ -2,24 +2,26 @@
 
 Hi! I'm Alegra Putra Anggara, a developer and student from Sidoarjo, East Java, Indonesia.
 
-I'm currently studying at SMK Islam Krembung. I enjoy developing web applications, building REST APIs, creating automation tools, and exploring new technologies with JavaScript and Python.
+I'm currently studying at SMK Islam Krembung. I enjoy building web applications, developing REST APIs, creating automation tools, and exploring new technologies using JavaScript and Python.
 
-Halo! Saya Alegra, seorang pelajar yang memiliki ketertarikan besar di dunia teknologi dan programming. Saya senang bereksperimen, mengembangkan project, serta mempelajari hal-hal baru untuk meningkatkan kemampuan saya.
+Halo! Saya Alegra, seorang pelajar yang tertarik dengan dunia teknologi dan programming. Saya senang mempelajari hal baru, bereksperimen dengan berbagai teknologi, dan membangun project yang bermanfaat.
 
 🚀 What I'm Interested In
 
-- Web Development & Responsive Design
+- Web Development
 - REST API & Backend Development
-- JavaScript & Python Programming
-- Automation & Development Tools
+- JavaScript & Python
+- Automation Tools
 - UI/UX Design
 - Open Source Projects
 
-I believe that every project is an opportunity to learn something new.
+I'm always learning, experimenting, and improving my skills through real-world projects.
+
+Saya percaya bahwa setiap project adalah kesempatan untuk belajar, berkembang, dan menciptakan sesuatu yang lebih baik.
 
 ---
 
-🌐 Socials
+🌐 Connect With Me
 
 <p align="left">
   <a href="https://instagram.com/egaa_166">
@@ -40,15 +42,15 @@ I believe that every project is an opportunity to learn something new.
 
 Languages
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
 </p>Frameworks & Libraries
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
@@ -56,7 +58,7 @@ Languages
   <img src="https://img.shields.io/badge/Nodemon-233056?style=for-the-badge&logo=nodemon&logoColor=76D04B" />
 </p>Tools & Platforms
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
@@ -67,31 +69,34 @@ Languages
   <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 </p>---
 
 📊 GitHub Analytics
 
 <p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=putraalegra6-collab&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" />
+  <img src="https://streak-stats.demolab.com?user=putraalegra6-collab&theme=radical&hide_border=true" width="100%" />
 </p><p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=putraalegra6-collab&theme=radical&hide_border=true" />
-</p><p align="center">
-  <img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=putraalegra6-collab&layout=compact&theme=radical&hide_border=true&langs_count=8" />
+  <a href="https://github.com/putraalegra6-collab?tab=repositories">
+    <img src="https://img.shields.io/badge/View_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>---
 
-🏆 GitHub Trophies
+🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=putraalegra6-collab&theme=radical&no-frame=true&no-bg=true&column=4" width="100%" />
+  <img src="https://img.shields.io/badge/Always_Learning-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Building_Projects-FF1493?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open_Source-008080?style=for-the-badge" />
 </p>---
 
 🔝 Explore My Repositories
 
-Interested in what I'm building?
+Interested in my projects and experiments?
 
 <p align="center">
   <a href="https://github.com/putraalegra6-collab?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>---
 
@@ -99,4 +104,6 @@ Interested in what I'm building?
   <b>Learning. Building. Improving.</b>
   <br />
   <sub>Terus belajar, terus berkarya, dan terus berkembang.</sub>
+</p><p align="center">
+  <i>Made with dedication by Alegra Putra Anggara.</i>
 </p>
