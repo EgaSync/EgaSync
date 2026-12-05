@@ -17,9 +17,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Collaborate-161b22?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/SMK%20Islam%20Krembung-0d1117?style=flat-square&logo=google-scholar&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sidoarjo%2C%20Indonesia-161b22?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" height="55" alt="GitHub" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="http://smkislamkrembung.sch.id/logo.webp" height="55" alt="SMK Islam Krembung" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Seal_of_Sidoarjo_Regency.svg/240px-Seal_of_Sidoarjo_Regency.svg.png" height="55" alt="Kabupaten Sidoarjo" />
 </p>
 
 <p align="center">
