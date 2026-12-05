@@ -1,15 +1,33 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Alegra%20Putra%20Anggara&fontSize=38&fontColor=ffffff&color=0:0d1117,100:161b22&stroke=ffffff&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=Developer%20%7C%20Student%20%7C%20Tech%20Enthusiast&descSize=14&descAlignY=65&descColor=8b949e" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Alegra%20Putra%20Anggara&fontSize=40&fontColor=ffffff&color=0:0d1117,100:161b22&stroke=ffffff&strokeWidth=1&animation=fadeIn&fontAlignY=42&desc=Developer%20%7C%20Student%20%7C%20Tech%20Enthusiast&descSize=15&descAlignY=62&descColor=8b949e" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Building+Ideas+Into+Reality+%E2%9C%A6;Web+Developer+%26+Programmer;Always+Learning+Something+New;Open+Source+Enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=FFFFFF&center=true&vCenter=true&multiline=false&width=550&height=40&lines=Building+Ideas+Into+Reality+%E2%9C%A6;Web+Developer+%26+Programmer;Always+Learning+Something+New;Open+Source+Enthusiast;REST+API+%26+Automation+Builder" />
 </p>
+
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to%20Collaborate-161b22?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Student%20%40%20SMK%20Islam%20Krembung-0d1117?style=flat-square&logo=google-scholar&logoColor=white" />
+  <img src="https://img.shields.io/badge/Based%20in%20Sidoarjo%2C%20Indonesia-161b22?style=flat-square&logo=googlemaps&logoColor=white" />
+</p>
+
+<br/>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=putraalegra6-collab&style=flat-square&color=ffffff&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/putraalegra6-collab?style=flat-square&color=ffffff&labelColor=161b22&label=FOLLOWERS" />
 </p>
-
 ---
 
 ## 💫 About Me
