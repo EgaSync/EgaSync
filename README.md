@@ -26,8 +26,14 @@
 
 <p align="center">
   <a href="https://smkislamkrembung.sch.id/">
-    <img src="http://smkislamkrembung.sch.id/logo.webp" height="60" alt="SMK Islam Krembung" />
+    <img src="http://smkislamkrembung.sch.id/logo.webp" height="55" alt="SMK Islam Krembung" title="SMK Islam Krembung" />
   </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/putraalegra6-collab">
+    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" height="55" alt="GitHub" title="GitHub" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/cinquième/Logo_Kabupaten_Sidoarjo.png/240px-Logo_Kabupaten_Sidoarjo.png" height="55" alt="Sidoarjo" title="Kabupaten Sidoarjo" />
 </p>
 
 <br/>
