@@ -1,74 +1,91 @@
-Alegra Putra Anggara
+💫 About Me:
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;JavaScript+%26+Python+Enthusiast;Building+Tools+That+Matter" alt="Typing SVG" />
-</p><p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" />
-  </a>
-  <a href="https://instagram.com/nandz.404">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://youtube.com/@NandSkie">
-    <img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat-square&logo=youtube&logoColor=white" />
-  </a>
-</p>---
+Hi, I'm Alegra Putra Anggara, a developer and student from Sidoarjo, East Java, Indonesia.
 
-About Me
+I'm currently studying at SMK Islam Krembung. I enjoy building web applications, developing REST APIs, creating automation tools, and exploring new technologies using JavaScript and Python.
 
-Hi, I'm Alegra Putra Anggara, a 16-year-old developer from Sidoarjo, East Java, Indonesia.
+Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia programming, dan membangun project yang bermanfaat.
 
-I'm currently a student at SMK Islam Krembung, passionate about building software, exploring new technologies, and turning ideas into practical applications.
+I'm passionate about:
 
-My main interests include:
+- Web Development
+- REST API & Backend Development
+- JavaScript & Python
+- Automation Tools
+- UI/UX Design
+- Open Source Projects
 
-- Web development and modern user interfaces.
-- REST API development and integrations.
-- Automation tools and scripting.
-- WhatsApp utilities and bot development.
-- Exploring JavaScript and Python ecosystems.
+Always learning, experimenting, and improving my skills.
 
-I enjoy building projects that focus on functionality, simplicity, and solving real-world problems.
-
-Featured Projects
-
-Project| Description
-Fix Status| A tool designed to improve WhatsApp Status upload quality.
-Full Profile| A utility that converts WhatsApp profile pictures into full-screen images.
-
-Tech Stack
-
-Languages & Core Technologies
+🌐 Socials:
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css" />
-</p>Frameworks & Runtime
+  <a href="https://instagram.com/egaa_166">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://tiktok.com/@egaa_122">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  </a>
+  <a href="https://github.com/putraalegra6-collab">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>💻 Tech Stack:
+
+Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,tailwind" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+</p>Frameworks & Libraries
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nodemon-233056?style=for-the-badge&logo=nodemon&logoColor=76D04B" />
 </p>Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,figma" />
-</p>Development Environment
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linode-00A95C?style=for-the-badge&logo=linode&logoColor=white" />
+  <img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" />
+</p>📊 GitHub Stats:
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=putraalegra6-collab&show_icons=true&theme=radical&hide_border=true" width="100%" />
+</p><p align="center">
+  <img src="https://streak-stats.demolab.com?user=putraalegra6-collab&theme=radical&hide_border=true" width="100%" />
+</p><p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=putraalegra6-collab&layout=compact&theme=radical&hide_border=true" />
+</p>🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=putraalegra6-collab&theme=radical&no-frame=true&column=6" width="100%" />
+</p>🔝 Top Contributed Repo
+
+Explore my repositories and discover what I'm working on.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=windows,vscode,linux" />
-</p>GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent&title_color=ffffff&text_color=999999&icon_color=ffffff" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent&title_color=ffffff&text_color=999999" />
-</p>Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=00000000&color=999999&line=ffffff&point=ffffff&area=true&hide_border=true" width="100%" />
-</p>GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=onestar&no-frame=true&no-bg=true&column=6" width="100%" />
+  <a href="https://github.com/putraalegra6-collab?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>---
 
 <p align="center">
-  <sub>Building, learning, and improving — one project at a time.</sub>
+  <b>Learning • Building • Improving</b>
+  <br/>
+  <sub>Terus belajar, terus berkembang.</sub>
 </p>
