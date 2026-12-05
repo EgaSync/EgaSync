@@ -1,18 +1,20 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Alegra%20Putra%20Anggara&fontSize=40&fontColor=ffffff&color=0:0d1117,100:161b22&stroke=ffffff&strokeWidth=1&animation=fadeIn&fontAlignY=42&desc=Developer%20%7C%20Student%20%7C%20Tech%20Enthusiast&descSize=15&descAlignY=62&descColor=8b949e" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Alegra%20Putra%20Anggara&fontSize=42&fontColor=ffffff&color=0:0d1117,100:161b22&stroke=ffffff&strokeWidth=1&animation=fadeIn&fontAlignY=40&desc=Developer%20%7C%20Student%20%7C%20Tech%20Enthusiast&descSize=16&descAlignY=60&descColor=8b949e" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=FFFFFF&center=true&vCenter=true&width=550&height=40&lines=Building+Ideas+Into+Reality+%E2%9C%A6;Web+Developer+%26+Programmer;Always+Learning+Something+New;Open+Source+Enthusiast;REST+API+%26+Automation+Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&height=45&lines=Building+Ideas+Into+Reality+%E2%9C%A6;Web+Developer+%26+Programmer;Always+Learning+Something+New;Open+Source+Enthusiast;REST+API+%26+Automation+Builder" />
 </p>
 
 <br/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
 </p>
 
@@ -23,11 +25,11 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/github/ffffff" height="55" alt="GitHub" />
+  <img src="https://cdn.simpleicons.org/github/ffffff" height="52" alt="GitHub" />
   &nbsp;&nbsp;&nbsp;
-  <img src="http://smkislamkrembung.sch.id/logo.webp" height="55" alt="SMK Islam Krembung" />
+  <img src="http://smkislamkrembung.sch.id/logo.webp" height="52" alt="SMK Islam Krembung" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/putraalegra6-collab/putraalegra6-collab/main/1001135843.png" height="55" alt="Kabupaten Sidoarjo" />
+  <img src="https://raw.githubusercontent.com/putraalegra6-collab/putraalegra6-collab/main/1001135843.png" height="52" alt="Kabupaten Sidoarjo" />
 </p>
 
 <br/>
@@ -41,37 +43,20 @@
 
 ## 💫 About Me
 
-Hi! I'm **Alegra Putra Anggara**, a developer and student from **Sidoarjo, East Java, Indonesia**.
+Halo! Saya **Alegra Putra Anggara**, seorang developer dan siswa dari **Sidoarjo, Jawa Timur**.
 
-I'm currently studying at **SMK Islam Krembung**. I enjoy exploring technology, developing web applications, building REST APIs, and creating automation tools using **JavaScript** and **Python**.
+Saya sedang menempuh pendidikan di **SMK Islam Krembung**. Saya punya ketertarikan tinggi terhadap teknologi, khususnya dalam membangun aplikasi web, REST API, dan tools otomatisasi menggunakan **JavaScript**, **TypeScript**, dan **Python**.
 
-Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia programming, dan membangun project yang bermanfaat.
+Saya senang belajar teknologi baru, mencoba berbagai pendekatan dalam programming, dan mengubah ide menjadi project yang nyata & bermanfaat. Setiap project yang saya kerjakan adalah kesempatan untuk berkembang dan meningkatkan skill.
+
+Saya percaya bahwa konsistensi dan rasa ingin tahu adalah kunci untuk terus maju di dunia teknologi.
 
 ---
 
 ## 🚀 What I'm Interested In
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=800&color=8B949E&center=true&vCenter=true&width=600&lines=Web+Development+%26+Responsive+Interfaces;REST+API+%26+Backend+Development;JavaScript+%26+Python+Programming;Automation+Tools;UI%2FUX+Design;Open+Source+Projects" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://instagram.com/egaa_166">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://tiktok.com/@egaa_122">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
-  </a>
-  <a href="https://wa.me/62881026046579">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
-  <a href="https://github.com/putraalegra6-collab">
-    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=800&color=8B949E&center=true&vCenter=true&width=650&lines=Web+Development+%26+Responsive+Interfaces;REST+API+%26+Backend+Development;JavaScript+%26+Python+Programming;Automation+Tools+%26+Scripting;UI%2FUX+Design;Open+Source+Projects;Continuous+Learning" />
 </p>
 
 ---
@@ -87,16 +72,59 @@ Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia program
 **Frameworks & Libraries**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,tailwind" />
+  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,tailwind,express" />
 </p>
 
 **Tools & Platforms**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,figma,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,docker,postman,figma,vscode" />
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,postman,docker" />
+  <img src="https://skillicons.dev/icons?i=linux,bash" />
+</p>
+
+---
+
+## 📂 Featured Projects
+
+> Ganti dengan project terbaikmu.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Project Name 1</h3>
+      <p>Deskripsi singkat project — apa yang dikerjakan dan kenapa dibuat.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+      </p>
+      <p>
+        <a href="#">🌐 Live Demo</a> &nbsp;•&nbsp; 
+        <a href="#">📦 GitHub</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Project Name 2</h3>
+      <p>Deskripsi singkat project — apa yang dikerjakan dan kenapa dibuat.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      </p>
+      <p>
+        <a href="#">🌐 Live Demo</a> &nbsp;•&nbsp; 
+        <a href="#">📦 GitHub</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center" style="margin-top: 20px;">
+  <a href="https://github.com/putraalegra6-collab?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20MY%20PROJECTS-ffffff?style=for-the-badge&logo=github&logoColor=0D1117" />
+  </a>
 </p>
 
 ---
@@ -111,10 +139,6 @@ Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia program
 <p align="center">
   <img width="95%" src="https://streak-stats.demolab.com?user=putraalegra6-collab&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=8b949e&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 </p>
-
----
-
-## 📈 Contribution Activity
 
 <p align="center">
   <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=putraalegra6-collab&theme=github_dark" />
@@ -138,28 +162,34 @@ Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia program
 <p align="center">
   <img src="https://img.shields.io/badge/DEVELOPER-111827?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/ALWAYS_IMPROVING-161b22?style=flat-square&logo=gitbook&logoColor=white" />
+  <img src="https://img.shields.io/badge/TECH_ENTHUSIAST-0d1117?style=flat-square&logo=lightning&logoColor=white" />
 </p>
 
 ---
 
-## 📌 Explore My Repositories
+## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/putraalegra6-collab?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-ffffff?style=for-the-badge&logo=github&logoColor=0D1117" />
+  <a href="https://instagram.com/egaa_166">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://tiktok.com/@egaa_122">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  </a>
+  <a href="https://wa.me/62881026046579">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="https://github.com/putraalegra6-collab">
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
-<p align="center">
-  Interested in my projects and experiments? Feel free to explore my repositories.
-</p>
-
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:161b22,100:0d1117&section=footer&fontColor=ffffff&fontSize=14&text=Learning.%20Building.%20Improving.&fontAlignY=55&descColor=8b949e&desc=Terus%20belajar%2C%20terus%20berkarya%2C%20dan%20terus%20berkembang.&descSize=11&descAlignY=78" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:161b22,100:0d1117&section=footer&fontColor=ffffff&fontSize=15&text=Learning.%20Building.%20Improving.&fontAlignY=52&descColor=8b949e&desc=Terus%20belajar%2C%20terus%20berkarya%2C%20dan%20terus%20berkembang.&descSize=12&descAlignY=75" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&pause=2000&color=8B949E&center=true&vCenter=true&width=400&lines=Made+with+dedication+by+Alegra+Putra+Anggara+%E2%9C%A6" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&pause=2000&color=8B949E&center=true&vCenter=true&width=450&lines=Made+with+dedication+by+Alegra+Putra+Anggara+%E2%9C%A6" />
 </p>
