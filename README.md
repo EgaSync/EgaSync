@@ -92,7 +92,7 @@ Saya percaya bahwa konsistensi dan rasa ingin tahu adalah kunci untuk terus maju
   <tr>
     <td width="50%" valign="top">
       <h3>Qevorixx</h3>
-      <p>Tools untuk bypass berbagai shortlink secara otomatis. Support multi-link, riwayat lokal, dan beberapa tools tambahan.</p>
+      <p>A lightweight shortlink bypass tool that supports multiple services. Features multi-link processing, local history, and additional utility tools for a smoother experience.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
@@ -105,7 +105,7 @@ Saya percaya bahwa konsistensi dan rasa ingin tahu adalah kunci untuk terus maju
     </td>
     <td width="50%" valign="top">
       <h3>EgaaBox</h3>
-      <p>Simple file hosting yang gratis & anonim. Bisa upload sampai 2GB per file tanpa perlu akun.</p>
+      <p>A simple and anonymous file hosting service. Upload files up to 2GB without an account and get a direct shareable link instantly.</p>
       <p>
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
