@@ -4,22 +4,18 @@ Hi! I'm Alegra Putra Anggara, a developer and student from Sidoarjo, East Java, 
 
 I'm currently studying at SMK Islam Krembung. I enjoy building web applications, developing REST APIs, creating automation tools, and exploring new technologies using JavaScript and Python.
 
-Halo! Saya Alegra, seorang pelajar yang tertarik dengan dunia teknologi dan programming. Saya senang mempelajari hal baru, bereksperimen dengan berbagai teknologi, dan membangun project yang bermanfaat.
+Halo! Saya Alegra, seorang pelajar yang memiliki ketertarikan besar terhadap dunia teknologi dan programming. Saya senang mempelajari hal baru, bereksperimen dengan berbagai teknologi, serta membangun project yang bermanfaat.
 
-🚀 What I'm Interested In
+🚀 Interests & Focus
 
 - Web Development
 - REST API & Backend Development
-- JavaScript & Python
+- JavaScript & Python Programming
 - Automation Tools
 - UI/UX Design
 - Open Source Projects
 
-I'm always learning, experimenting, and improving my skills through real-world projects.
-
-Saya percaya bahwa setiap project adalah kesempatan untuk belajar, berkembang, dan menciptakan sesuatu yang lebih baik.
-
----
+Always learning, experimenting, and improving through every project.
 
 🌐 Connect With Me
 
@@ -36,9 +32,7 @@ Saya percaya bahwa setiap project adalah kesempatan untuk belajar, berkembang, d
   <a href="https://github.com/putraalegra6-collab">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>---
-
-💻 Tech Stack
+</p>💻 Tech Stack
 
 Languages
 
@@ -70,40 +64,35 @@ Languages
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</p>---
-
-📊 GitHub Analytics
+</p>📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=putraalegra6-collab&theme=radical&hide_border=true" width="100%" />
+  <img width="100%" src="https://streak-stats.demolab.com?user=putraalegra6-collab&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=58A6FF&currStreakLabel=8B5CF6&sideLabels=58A6FF&dates=8B949E" />
 </p><p align="center">
   <a href="https://github.com/putraalegra6-collab?tab=repositories">
-    <img src="https://img.shields.io/badge/View_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>---
-
-🏆 GitHub Achievements
+</p>🏆 Achievements & Goals
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Always_Learning-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Building_Projects-FF1493?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Open_Source-008080?style=for-the-badge" />
-</p>---
+  <img src="https://img.shields.io/badge/01-LEARNING-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/02-BUILDING-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/03-IMPROVING-0891B2?style=for-the-badge" />
+</p>Continuously developing new skills, exploring ideas, and working on meaningful projects.
 
-🔝 Explore My Repositories
+📂 Explore My Projects
 
-Interested in my projects and experiments?
+Interested in what I'm building?
 
 <p align="center">
   <a href="https://github.com/putraalegra6-collab?tab=repositories">
     <img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>---
-
-<p align="center">
+</p><p align="center">
+  <br />
   <b>Learning. Building. Improving.</b>
   <br />
   <sub>Terus belajar, terus berkarya, dan terus berkembang.</sub>
-</p><p align="center">
-  <i>Made with dedication by Alegra Putra Anggara.</i>
+  <br /><br />
+  <i>Crafted by Alegra Putra Anggara.</i>
 </p>
