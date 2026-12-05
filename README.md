@@ -10,7 +10,7 @@ Hi! I'm Alegra Putra Anggara, a developer and student from Sidoarjo, East Java, 
 
 I'm currently studying at SMK Islam Krembung. I enjoy exploring technology, developing web applications, building REST APIs, and creating automation tools using JavaScript and Python.
 
-Saya tertarik dengan dunia programming dan teknologi. Bagi saya, setiap project adalah kesempatan untuk belajar, bereksperimen, dan mengembangkan kemampuan.
+Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia programming, dan membangun project yang bermanfaat.
 
 🚀 What I'm Interested In
 
@@ -53,7 +53,6 @@ Languages
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,figma,canva,vscode" />
 </p>📊 GitHub Analytics
-📊 GitHub Analytics
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=putraalegra6-collab&theme=github_dark" />
@@ -67,23 +66,25 @@ Languages
 </p>🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=putraalegra6-collab&theme=darkhub&no-frame=true&no-bg=true&column=4" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=putraalegra6-collab&theme=matrix&no-frame=true&no-bg=true&column=4&margin-w=10" />
+  <img src="https://img.shields.io/badge/OPEN_SOURCE-00D9A6?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/CONTINUOUS_LEARNING-168F78?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/PROJECT_BUILDER-087F8C?style=for-the-badge&logo=codeproject&logoColor=white" />
+</p><p align="center">
+  <img src="https://img.shields.io/badge/DEVELOPER-111827?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/ALWAYS_IMPROVING-00D9A6?style=flat-square&logo=gitbook&logoColor=white" />
 </p>📌 Explore My Repositories
 
 <p align="center">
   <a href="https://github.com/putraalegra6-collab?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20My%20Projects-00D9A6?style=for-the-badge&logo=github&logoColor=0D1117" />
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-00D9A6?style=for-the-badge&logo=github&logoColor=0D1117" />
   </a>
 </p><p align="center">
   Interested in my projects and experiments? Feel free to explore my repositories.
 </p>✦ A Little Reminder
 
 <p align="center">
-  <b>Learning. Building. Improving.</b><br/>
+  <b>Learning. Building. Improving.</b>
+  <br/>
   Terus belajar, terus berkarya, dan terus berkembang.
   <br/><br/>
   <i>Made with dedication by Alegra Putra Anggara.</i>
