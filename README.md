@@ -88,34 +88,31 @@ Saya percaya bahwa konsistensi dan rasa ingin tahu adalah kunci untuk terus maju
 
 ## 📂 Featured Projects
 
-> Ganti dengan project terbaikmu.
-
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Project Name 1</h3>
-      <p>Deskripsi singkat project — apa yang dikerjakan dan kenapa dibuat.</p>
+      <h3>Qevorixx</h3>
+      <p>Tools untuk bypass berbagai shortlink secara otomatis. Support multi-link, riwayat lokal, dan beberapa tools tambahan.</p>
       <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
       </p>
       <p>
-        <a href="#">🌐 Live Demo</a> &nbsp;•&nbsp; 
-        <a href="#">📦 GitHub</a>
+        <a href="https://qevorixxx.netlify.app/">🌐 Live Demo</a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>Project Name 2</h3>
-      <p>Deskripsi singkat project — apa yang dikerjakan dan kenapa dibuat.</p>
+      <h3>EgaaBox</h3>
+      <p>Simple file hosting yang gratis & anonim. Bisa upload sampai 2GB per file tanpa perlu akun.</p>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
       </p>
       <p>
-        <a href="#">🌐 Live Demo</a> &nbsp;•&nbsp; 
-        <a href="#">📦 GitHub</a>
+        <a href="https://egabox.lovable.app/">🌐 Live Demo</a>
       </p>
     </td>
   </tr>
@@ -179,7 +176,7 @@ Saya percaya bahwa konsistensi dan rasa ingin tahu adalah kunci untuk terus maju
   <a href="https://wa.me/62881026046579">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
-  <a href="https://github.com/putraalegra6-collab">
+  <a href="https://github.com/EgaSync">
     <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
