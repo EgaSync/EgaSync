@@ -18,22 +18,16 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to%20Collaborate-161b22?style=flat-square&logo=github&logoColor=white" />
-  <a href="https://smkislamkrembung.sch.id/">
-    <img src="https://img.shields.io/badge/SMK%20Islam%20Krembung-0d1117?style=flat-square&logo=google-scholar&logoColor=white" />
-  </a>
+  <img src="https://img.shields.io/badge/SMK%20Islam%20Krembung-0d1117?style=flat-square&logo=google-scholar&logoColor=white" />
   <img src="https://img.shields.io/badge/Sidoarjo%2C%20Indonesia-161b22?style=flat-square&logo=googlemaps&logoColor=white" />
 </p>
 
 <p align="center">
-  <a href="https://smkislamkrembung.sch.id/">
-    <img src="http://smkislamkrembung.sch.id/logo.webp" height="55" alt="SMK Islam Krembung" title="SMK Islam Krembung" />
-  </a>
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" height="55" alt="GitHub" />
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/putraalegra6-collab">
-    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" height="55" alt="GitHub" title="GitHub" />
-  </a>
+  <img src="http://smkislamkrembung.sch.id/logo.webp" height="55" alt="SMK Islam Krembung" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/cinquième/Logo_Kabupaten_Sidoarjo.png/240px-Logo_Kabupaten_Sidoarjo.png" height="55" alt="Sidoarjo" title="Kabupaten Sidoarjo" />
+  <img src="https://img.shields.io/badge/📍%20Sidoarjo-Jawa%20Timur%2C%20Indonesia-161b22?style=for-the-badge&logoColor=white" alt="Sidoarjo" />
 </p>
 
 <br/>
