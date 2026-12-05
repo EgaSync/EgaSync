@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" height="55" alt="GitHub" />
+  <img src="https://cdn.simpleicons.org/github/ffffff" height="55" alt="GitHub" />
   &nbsp;&nbsp;&nbsp;
   <img src="http://smkislamkrembung.sch.id/logo.webp" height="55" alt="SMK Islam Krembung" />
   &nbsp;&nbsp;&nbsp;
