@@ -66,7 +66,7 @@ Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia program
 **Tools & Platforms**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,figma,canva,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,figma,vscode" />
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,bash,postman,docker" />
