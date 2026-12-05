@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=FFFFFF&center=true&vCenter=true&multiline=false&width=550&height=40&lines=Building+Ideas+Into+Reality+%E2%9C%A6;Web+Developer+%26+Programmer;Always+Learning+Something+New;Open+Source+Enthusiast;REST+API+%26+Automation+Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=FFFFFF&center=true&vCenter=true&width=550&height=40&lines=Building+Ideas+Into+Reality+%E2%9C%A6;Web+Developer+%26+Programmer;Always+Learning+Something+New;Open+Source+Enthusiast;REST+API+%26+Automation+Builder" />
 </p>
 
 <br/>
@@ -19,9 +19,15 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to%20Collaborate-161b22?style=flat-square&logo=github&logoColor=white" />
   <a href="https://smkislamkrembung.sch.id/">
-    <img src="https://img.shields.io/badge/SMK%20Islam%20Krembung-0d1117?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAAAdgAAAHYBTnsmCAAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAADQSURBVCiRpZIxCsIwFIa%2FpqXFxcXFxcVBPIB4AQ%2FgJXoAD%2BAFHFzcXFxcXBzEg4iLIFIoNGlJ8ixJ2%2FTeQCAf%2F%2F%2F%2FLwkhJIQQAADHGIIQAwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAAAAA%3D%3D&logoColor=white" />
+    <img src="https://img.shields.io/badge/SMK%20Islam%20Krembung-0d1117?style=flat-square&logo=google-scholar&logoColor=white" />
   </a>
   <img src="https://img.shields.io/badge/Sidoarjo%2C%20Indonesia-161b22?style=flat-square&logo=googlemaps&logoColor=white" />
+</p>
+
+<p align="center">
+  <a href="https://smkislamkrembung.sch.id/">
+    <img src="http://smkislamkrembung.sch.id/logo.webp" height="60" alt="SMK Islam Krembung" />
+  </a>
 </p>
 
 <br/>
