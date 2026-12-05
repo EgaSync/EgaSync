@@ -35,8 +35,8 @@
 <br/>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=putraalegra6-collab&style=flat-square&color=ffffff&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/github/followers/putraalegra6-collab?style=flat-square&color=ffffff&labelColor=161b22&label=FOLLOWERS" />
+  <img src="https://komarev.com/ghpvc/?username=EgaSync&style=flat-square&color=ffffff&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/EgaSync?style=flat-square&color=ffffff&labelColor=161b22&label=FOLLOWERS" />
 </p>
 
 ---
@@ -119,7 +119,7 @@ Saya percaya bahwa konsistensi dan rasa ingin tahu adalah kunci untuk terus maju
 </table>
 
 <p align="center" style="margin-top: 20px;">
-  <a href="https://github.com/putraalegra6-collab?tab=repositories">
+  <a href="https://github.com/EgaSync?tab=repositories">
     <img src="https://img.shields.io/badge/EXPLORE%20ALL%20MY%20PROJECTS-ffffff?style=for-the-badge&logo=github&logoColor=0D1117" />
   </a>
 </p>
@@ -129,21 +129,21 @@ Saya percaya bahwa konsistensi dan rasa ingin tahu adalah kunci untuk terus maju
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=putraalegra6-collab&theme=github_dark" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=putraalegra6-collab&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EgaSync&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EgaSync&theme=github_dark" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=putraalegra6-collab&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=8b949e&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+  <img width="95%" src="https://streak-stats.demolab.com?user=EgaSync&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=8b949e&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=putraalegra6-collab&theme=github_dark" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EgaSync&theme=github_dark" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=putraalegra6-collab&theme=github_dark" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=putraalegra6-collab&theme=github_dark&utcOffset=7" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EgaSync&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EgaSync&theme=github_dark&utcOffset=7" />
 </p>
 
 ---
