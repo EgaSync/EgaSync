@@ -60,13 +60,16 @@ Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia program
 **Frameworks & Libraries**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,tailwind,express,vite" />
+  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,tailwind" />
 </p>
 
 **Tools & Platforms**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,figma,canva,vscode,linux,bash,postman,docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,figma,canva,vscode" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,postman,docker" />
 </p>
 
 ---
@@ -91,7 +94,8 @@ Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia program
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=putraalegra6-collab&theme=github-compact&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=8b949e" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=putraalegra6-collab&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=putraalegra6-collab&theme=github_dark&utcOffset=7" />
 </p>
 
 ---
@@ -107,10 +111,6 @@ Saya senang mempelajari teknologi baru, mencoba berbagai hal dalam dunia program
 <p align="center">
   <img src="https://img.shields.io/badge/DEVELOPER-111827?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/ALWAYS_IMPROVING-161b22?style=flat-square&logo=gitbook&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=putraalegra6-collab&theme=onestar&no-frame=true&row=1&column=6" />
 </p>
 
 ---
