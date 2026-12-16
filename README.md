@@ -63,49 +63,36 @@ Languages
 </p>  
 <p align="center">  
   <img src="https://skillicons.dev/icons?i=linux,bash" />  
-</p>  
----
+</p>
 
 ## 📂 Featured Projects
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:ffffff,100:0d1117&width=100%" />
-      <h3 align="center">⚡ Qevorixx</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/BYPASS%20TOOL-161b22?style=flat-square&logo=speedtest&logoColor=white" />
-      </p>
-      <p>Tools untuk bypass berbagai shortlink secara otomatis. Support multi-link, riwayat lokal, dan beberapa tools tambahan untuk mempercepat workflow.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-      </p>
-      <p align="center">
-        <a href="https://qevorixxx.vercel.app">
-          <img src="https://img.shields.io/badge/BUKA-ffffff?style=for-the-badge&logo=rocket&logoColor=0d1117" />
-        </a>
-      </p>
+    <td width="50%" valign="top" align="center">
+      <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:ffffff,100:0d1117&width=100%" /><br/><br/>
+      <h3>⚡ Qevorixx</h3>
+      <img src="https://img.shields.io/badge/BYPASS%20TOOL-161b22?style=flat-square&logo=speedtest&logoColor=white" /><br/><br/>
+      <p align="left">Tools untuk bypass berbagai shortlink secara otomatis. Support multi-link, riwayat lokal, dan beberapa tools tambahan untuk mempercepat workflow.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /><br/><br/>
+      <a href="https://qevorixxx.vercel.app">
+        <img src="https://img.shields.io/badge/BUKA-ffffff?style=for-the-badge&logo=rocket&logoColor=0d1117" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:ffffff,100:0d1117&width=100%" />
-      <h3 align="center">📦 EgaaBox</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/FILE%20HOSTING-161b22?style=flat-square&logo=databricks&logoColor=white" />
-      </p>
-      <p>Simple file hosting yang gratis & anonim. Bisa upload sampai 2GB per file tanpa perlu akun, cocok buat sharing cepat.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-      </p>
-      <p align="center">
-        <a href="https://egabox.lovable.app/">
-          <img src="https://img.shields.io/badge/BUKA-ffffff?style=for-the-badge&logo=rocket&logoColor=0d1117" />
-        </a>
-      </p>
+    <td width="50%" valign="top" align="center">
+      <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:ffffff,100:0d1117&width=100%" /><br/><br/>
+      <h3>📦 EgaaBox</h3>
+      <img src="https://img.shields.io/badge/FILE%20HOSTING-161b22?style=flat-square&logo=databricks&logoColor=white" /><br/><br/>
+      <p align="left">Simple file hosting yang gratis & anonim. Bisa upload sampai 2GB per file tanpa perlu akun, cocok buat sharing cepat.</p>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" /><br/><br/>
+      <a href="https://egabox.lovable.app/">
+        <img src="https://img.shields.io/badge/BUKA-ffffff?style=for-the-badge&logo=rocket&logoColor=0d1117" />
+      </a>
     </td>
   </tr>
 </table>
