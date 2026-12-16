@@ -23,10 +23,9 @@
 </p>  <br/>  <p align="center">  
   <img src="https://komarev.com/ghpvc/?username=EgaSync&style=flat-square&color=ffffff&label=PROFILE+VIEWS" />  
   <img src="https://img.shields.io/github/followers/EgaSync?style=flat-square&color=ffffff&labelColor=161b22&label=FOLLOWERS" />  
-</p>  
----
+</p>
 
-💫 About Me
+## 💫 About Me
 
 Halo! Saya Alegra Putra Anggara, seorang developer dan siswa dari Sidoarjo, Jawa Timur.
 
@@ -36,27 +35,27 @@ Saya senang belajar teknologi baru, mencoba berbagai pendekatan dalam programmin
 
 Saya percaya bahwa konsistensi dan rasa ingin tahu adalah kunci untuk terus maju di dunia teknologi.
 
-
----
-
-🚀 What I'm Interested In
+## 🚀 What I'm Interested In
 
 <p align="center">  
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=800&color=8B949E&center=true&vCenter=true&width=650&lines=Web+Development+%26+Responsive+Interfaces;REST+API+%26+Backend+Development;JavaScript+%26+Python+Programming;Automation+Tools+%26+Scripting;UI%2FUX+Design;Open+Source+Projects;Continuous+Learning" />  
-</p>  
----
+</p>
 
-💻 Tech Stack
+## 💻 Tech Stack
 
-Languages
+**Languages**
 
 <p align="center">  
   <img src="https://skillicons.dev/icons?i=js,ts,python,html,css" />  
-</p>  Frameworks & Libraries
+</p>
+
+**Frameworks & Libraries**
 
 <p align="center">  
   <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,tailwind,express" />  
-</p>  Tools & Platforms
+</p>
+
+**Tools & Platforms**
 
 <p align="center">  
   <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,cloudflare,nginx,mysql,sqlite,docker,postman,figma,vscode" />  
@@ -101,38 +100,39 @@ Languages
   <a href="https://github.com/EgaSync?tab=repositories">
     <img src="https://img.shields.io/badge/EXPLORE%20ALL%20MY%20PROJECTS-ffffff?style=for-the-badge&logo=github&logoColor=0D1117" />
   </a>
-</p>  
----
+</p>
 
-📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <p align="center">  
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EgaSync&theme=github_dark" />  
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EgaSync&theme=github_dark" />  
-</p>  <p align="center">  
+</p>  
+<p align="center">  
   <img width="95%" src="https://streak-stats.demolab.com?user=EgaSync&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=8b949e&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />  
-</p>  <p align="center">  
+</p>  
+<p align="center">  
   <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EgaSync&theme=github_dark" />  
-</p>  <p align="center">  
+</p>  
+<p align="center">  
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EgaSync&theme=github_dark" />  
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EgaSync&theme=github_dark&utcOffset=7" />  
-</p>  
----
+</p>
 
-🏆 GitHub Achievements
+## 🏆 GitHub Achievements
 
 <p align="center">  
   <img src="https://img.shields.io/badge/OPEN_SOURCE-ffffff?style=for-the-badge&logo=github&logoColor=0d1117" />  
   <img src="https://img.shields.io/badge/CONTINUOUS_LEARNING-161b22?style=for-the-badge&logo=bookstack&logoColor=white" />  
   <img src="https://img.shields.io/badge/PROJECT_BUILDER-0d1117?style=for-the-badge&logo=codeproject&logoColor=white" />  
-</p>  <p align="center">  
+</p>  
+<p align="center">  
   <img src="https://img.shields.io/badge/DEVELOPER-111827?style=flat-square&logo=github&logoColor=white" />  
   <img src="https://img.shields.io/badge/ALWAYS_IMPROVING-161b22?style=flat-square&logo=gitbook&logoColor=white" />  
   <img src="https://img.shields.io/badge/TECH_ENTHUSIAST-0d1117?style=flat-square&logo=lightning&logoColor=white" />  
-</p>  
----
+</p>
 
-🌐 Connect With Me
+## 🌐 Connect With Me
 
 <p align="center">  
   <a href="https://instagram.com/egaa_166">  
@@ -147,11 +147,11 @@ Languages
   <a href="https://github.com/EgaSync">  
     <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />  
   </a>  
-</p>  
----
+</p>
 
 <p align="center">  
   <img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:161b22,100:0d1117&section=footer&fontColor=ffffff&fontSize=15&text=Learning.%20Building.%20Improving.&fontAlignY=52&descColor=8b949e&desc=Terus%20belajar%2C%20terus%20berkarya%2C%20dan%20terus%20berkembang.&descSize=12&descAlignY=75" width="100%"/>  
-</p>  <p align="center">  
+</p>  
+<p align="center">  
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&pause=2000&color=8B949E&center=true&vCenter=true&width=450&lines=Made+with+dedication+by+Alegra+Putra+Anggara+%E2%9C%A6" />  
 </p>
